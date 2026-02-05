@@ -1,0 +1,62 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 40px;
+    background-color: #f0f0f0;
+}
+
+h1 {
+    color: #333;
+    text-align: center;
+}
+
+textarea {
+    width: 500px;
+    height: 80px;
+    padding: 10px;
+    font-size: 16px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    display: block;
+    margin: 20px auto;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 10px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#submitBtn {
+    background-color: #4CAF50;
+    color: white;
+}
+
+#stopBtn {
+    background-color: #f44336;
+    color: white;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+#speedSlider {
+    width: 300px;
+    margin: 20px 10px;
+}
+
+#outputText {
+    width: 500px;
+    height: 60px;
+    margin: 20px auto;
+    padding: 15px;
+    background-color: white;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    font-size: 18px;
+    font-family: monospace;
+    overflow: auto;
+}
